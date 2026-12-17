@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя перша вебсторінка</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      color: #243047;
+      background: linear-gradient(135deg, #dceeff, #f2e8ff);
+    }
+    main {
+      width: min(90%, 620px);
+      padding: 48px 32px;
+      text-align: center;
+      background: white;
+      border-radius: 22px;
+      box-shadow: 0 12px 35px rgba(40, 55, 90, .12);
+    }
+    h1 { margin: 0 0 16px; font-size: clamp(2rem, 7vw, 3rem); }
+    p { color: #647087; line-height: 1.6; font-size: 1.1rem; }
+    button {
+      margin-top: 18px;
+      padding: 13px 24px;
+      border: 0;
+      border-radius: 999px;
+      color: white;
+      background: #6578df;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background: #4d60c6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Привіт! 👋</h1>
+    <p>Вітаю на моїй першій вебсторінці! Це мій невеликий навчальний проєкт, створений у межах практичної роботи.</p>
+    <button onclick="alert('Дякую за відвідування! 😊')">Натисни мене</button>
+  </main>
+</body>
+</html>
